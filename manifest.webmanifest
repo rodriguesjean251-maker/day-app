@@ -1,0 +1,10 @@
+{
+  "name": "day. — Seu dia, suas metas",
+  "short_name": "day.",
+  "description": "Organize seu dia, uma tarefa de cada vez.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "lang": "pt-BR"
+}
